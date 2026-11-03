@@ -57,7 +57,7 @@ OBJECTDIR=build/${CND_CONF}/${IMAGE_TYPE}
 DISTDIR=dist/${CND_CONF}/${IMAGE_TYPE}
 
 # Source Files Quoted if spaced
-SOURCEFILES_QUOTED_IF_SPACED=WW_DC_Projekt.c
+SOURCEFILES_QUOTED_IF_SPACED=src/main.c
 
 # Object Files Quoted if spaced
 OBJECTFILES_QUOTED_IF_SPACED=${OBJECTDIR}/WW_DC_Projekt.p1
@@ -67,7 +67,7 @@ POSSIBLE_DEPFILES=${OBJECTDIR}/WW_DC_Projekt.p1.d
 OBJECTFILES=${OBJECTDIR}/WW_DC_Projekt.p1
 
 # Source Files
-SOURCEFILES=WW_DC_Projekt.c
+SOURCEFILES=src/main.c
 
 
 
@@ -94,20 +94,20 @@ MP_PROCESSOR_OPTION=16F74
 # ------------------------------------------------------------------------------------
 # Rules for buildStep: compile
 ifeq ($(TYPE_IMAGE), DEBUG_RUN)
-${OBJECTDIR}/WW_DC_Projekt.p1: WW_DC_Projekt.c  nbproject/Makefile-${CND_CONF}.mk
+${OBJECTDIR}/WW_DC_Projekt.p1: src/main.c  nbproject/Makefile-${CND_CONF}.mk
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/WW_DC_Projekt.p1.d 
 	@${RM} ${OBJECTDIR}/WW_DC_Projekt.p1 
-	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c  -D__DEBUG=1   -mdfp=${DFP_DIR}/xc8  -fno-short-double -fno-short-float -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx032 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall $(COMPARISON_BUILD)  -std=c90 -gdwarf-3 -mstack=compiled:auto:auto     -o ${OBJECTDIR}/WW_DC_Projekt.p1 WW_DC_Projekt.c 
+	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c  -D__DEBUG=1   -mdfp=${DFP_DIR}/xc8  -fno-short-double -fno-short-float -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx032 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall $(COMPARISON_BUILD)  -std=c90 -gdwarf-3 -mstack=compiled:auto:auto     -o ${OBJECTDIR}/WW_DC_Projekt.p1 src/main.c
 	@-${MV} ${OBJECTDIR}/WW_DC_Projekt.d ${OBJECTDIR}/WW_DC_Projekt.p1.d 
 	@${FIXDEPS} ${OBJECTDIR}/WW_DC_Projekt.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
 	
 else
-${OBJECTDIR}/WW_DC_Projekt.p1: WW_DC_Projekt.c  nbproject/Makefile-${CND_CONF}.mk
+${OBJECTDIR}/WW_DC_Projekt.p1: src/main.c  nbproject/Makefile-${CND_CONF}.mk
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/WW_DC_Projekt.p1.d 
 	@${RM} ${OBJECTDIR}/WW_DC_Projekt.p1 
-	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c   -mdfp=${DFP_DIR}/xc8  -fno-short-double -fno-short-float -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx032 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall $(COMPARISON_BUILD)  -std=c90 -gdwarf-3 -mstack=compiled:auto:auto     -o ${OBJECTDIR}/WW_DC_Projekt.p1 WW_DC_Projekt.c 
+	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c   -mdfp=${DFP_DIR}/xc8  -fno-short-double -fno-short-float -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx032 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall $(COMPARISON_BUILD)  -std=c90 -gdwarf-3 -mstack=compiled:auto:auto     -o ${OBJECTDIR}/WW_DC_Projekt.p1 src/main.c
 	@-${MV} ${OBJECTDIR}/WW_DC_Projekt.d ${OBJECTDIR}/WW_DC_Projekt.p1.d 
 	@${FIXDEPS} ${OBJECTDIR}/WW_DC_Projekt.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
 	

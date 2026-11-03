@@ -56,11 +56,23 @@ The source code configures the microcontroller to use a 4 MHz clock.
 2. Install the MPLAB XC8 Compiler.
 3. Open MPLAB X IDE.
 4. Select `File → Open Project`.
-5. Choose the `Length_Measurement_PIC16F74` directory.
+5. Choose the repository root directory containing `Makefile` and `nbproject`.
 6. Build the project for the PIC16F74 microcontroller.
 7. Program the compiled firmware onto the microcontroller using a compatible programmer.
 
 Running the project requires the PIC16F74 hardware and an appropriate sensor connection. The source code alone does not provide a complete hardware setup.
+
+### Project Structure
+
+```
+.
+├── build/                    # generated build files
+├── dist/                     # compiled output files
+├── nbproject/                # MPLAB X project configuration
+├── src/                      # source files
+├── Makefile                  # MPLAB X build entry point
+├── README.md                 # this file
+```
 
 ### Limitations
 
@@ -126,11 +138,23 @@ Kod źródłowy konfiguruje mikrokontroler do pracy z zegarem o częstotliwości
 2. Zainstaluj kompilator MPLAB XC8.
 3. Uruchom MPLAB X IDE.
 4. Wybierz `File → Open Project`.
-5. Wskaż katalog `Length_Measurement_PIC16F74`.
+5. Wskaż katalog główny repozytorium zawierający `Makefile` oraz `nbproject`.
 6. Zbuduj projekt dla mikrokontrolera PIC16F74.
 7. Wgraj skompilowany program do mikrokontrolera za pomocą kompatybilnego programatora.
 
 Uruchomienie projektu wymaga fizycznego mikrokontrolera PIC16F74 oraz odpowiedniego podłączenia czujnika. Sam kod źródłowy nie zawiera kompletnej konfiguracji sprzętowej.
+
+### Struktura projektu
+
+```
+.
+├── build/                    # wygenerowane pliki kompilacji
+├── dist/                     # skompilowane pliki wynikowe
+├── nbproject/                # konfiguracja projektu MPLAB X
+├── src/                      # pliki źródłowe
+├── Makefile                  # główny plik budowania MPLAB X
+├── README.md                 # ten plik
+```
 
 ### Ograniczenia
 
