@@ -71,7 +71,7 @@ Running the project requires the PIC16F74 hardware and an appropriate sensor con
 ├── nbproject/                # MPLAB X project configuration
 ├── src/                      # source files
 ├── Makefile                  # MPLAB X build entry point
-├── README.md                 # this file
+└── README.md                 # this file
 ```
 
 ### Limitations
@@ -153,7 +153,7 @@ Uruchomienie projektu wymaga fizycznego mikrokontrolera PIC16F74 oraz odpowiedni
 ├── nbproject/                # konfiguracja projektu MPLAB X
 ├── src/                      # pliki źródłowe
 ├── Makefile                  # główny plik budowania MPLAB X
-├── README.md                 # ten plik
+└── README.md                 # ten plik
 ```
 
 ### Ograniczenia
