@@ -1,7 +1,6 @@
 # Conveyor Object Length Measurement / Pomiar długości przedmiotu na taśmie transportowej
 
 ## EN
-
 ### Overview
 
 This project implements a simple object length measurement system using the PIC16F74 microcontroller.
